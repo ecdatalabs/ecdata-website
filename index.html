@@ -51,6 +51,7 @@
     font-weight: 800; font-size: 17px; letter-spacing: -0.02em;
   }
   .mark span { color: var(--orange); }
+  .brand-sub { display: block; font-size: 11.5px; font-weight: 500; color: var(--muted); margin-top: 3px; line-height: 1.2; }
   .bar nav { display: flex; gap: 24px; font-size: 15px; font-weight: 500; }
   .bar nav a { text-decoration: none; color: var(--muted); }
   .bar nav a:hover { color: var(--navy); }
@@ -116,6 +117,7 @@
   @media (max-width: 720px) {
     body { font-size: 16px; }
     .bar nav { display: none; }
+    .brand-sub { display: none; }
     .hero { padding: 60px 0 56px; }
     section { padding: 52px 0; }
     .two { grid-template-columns: 1fr; }
@@ -131,7 +133,9 @@
   <div class="wrap bar">
     <a class="brand" href="/">
       <div class="mark">Ec<span>.</span></div>
-      <div>Ecdata Solution &amp; Service</div>
+      <div>Ecdata
+        <span class="brand-sub">Making data easy to understand for everyone</span>
+      </div>
     </a>
     <nav aria-label="Sections">
       <a href="#what-we-do">What we do</a>
