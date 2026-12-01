@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecdata Solution &amp; Service Sdn. Bhd. | Data experts and the EcTuition App</title>
+<meta name="description" content="Ecdata Solution &amp; Service Sdn. Bhd. is a Malaysian data and IT company founded in 2019. We provide data experts to IT services partners and build EcTuition App, a fee billing and class management system for tuition centres.">
+<link rel="canonical" href="https://www.ecdata.com.my/">
+<meta property="og:title" content="Ecdata Solution &amp; Service Sdn. Bhd.">
+<meta property="og:description" content="Malaysian data and IT company since 2019. IT outsourcing, and the maker of EcTuition App.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.ecdata.com.my/">
+<meta name="theme-color" content="#0E1A35">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+  :root {
+    --navy: #0E1A35;
+    --navy-soft: #1B2A4E;
+    --orange: #FF6B2C;
+    --orange-tint: #FFE4D6;
+    --teal: #00B894;
+    --paper: #FAFBFD;
+    --white: #FFFFFF;
+    --muted: #5A6A85;
+    --line: #E6EAF2;
+    --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    color: var(--navy-soft);
+    background: var(--paper);
+    line-height: 1.6;
+    font-size: 17px;
+  }
+  a { color: inherit; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  /* Header */
+  header { background: var(--white); border-bottom: 1px solid var(--line); }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 0; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 700; color: var(--navy); }
+  .mark {
+    width: 38px; height: 38px; border-radius: 9px; flex: none;
+    background: var(--navy); color: var(--white);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 17px; letter-spacing: -0.02em;
+  }
+  .mark span { color: var(--orange); }
+  .bar nav { display: flex; gap: 24px; font-size: 15px; font-weight: 500; }
+  .bar nav a { text-decoration: none; color: var(--muted); }
+  .bar nav a:hover { color: var(--navy); }
+
+  /* Hero */
+  .hero { background: var(--navy); color: var(--white); padding: 84px 0 76px; }
+  .eyebrow {
+    font-family: var(--mono); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--orange); margin: 0 0 18px;
+  }
+  h1 {
+    font-size: clamp(34px, 5.4vw, 56px); line-height: 1.08; letter-spacing: -0.025em;
+    margin: 0 0 22px; max-width: 16ch; font-weight: 800; text-wrap: balance;
+  }
+  .lede { font-size: 19px; color: rgba(255,255,255,0.78); max-width: 56ch; margin: 0 0 34px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block; text-decoration: none; font-weight: 600; font-size: 16px;
+    padding: 13px 22px; border-radius: 10px; border: 1.5px solid transparent;
+  }
+  .btn-primary { background: var(--orange); color: var(--white); }
+  .btn-primary:hover { background: #F25A1B; }
+  .btn-ghost { border-color: rgba(255,255,255,0.35); color: var(--white); }
+  .btn-ghost:hover { border-color: var(--white); }
+
+  /* Sections */
+  section { padding: 72px 0; }
+  h2 { font-size: clamp(26px, 3.4vw, 34px); line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 12px; color: var(--navy); }
+  .section-intro { color: var(--muted); max-width: 60ch; margin: 0 0 36px; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .card {
+    background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 30px;
+    display: flex; flex-direction: column;
+  }
+  .card h3 { font-size: 21px; margin: 0 0 10px; color: var(--navy); letter-spacing: -0.01em; }
+  .card p { margin: 0 0 14px; }
+  .card ul { margin: 0 0 20px; padding-left: 20px; color: var(--navy-soft); }
+  .card li { margin-bottom: 6px; }
+  .tag {
+    align-self: flex-start; font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 999px; margin-bottom: 16px;
+    background: var(--line); color: var(--navy-soft);
+  }
+  .tag.product { background: var(--orange-tint); color: #B8410F; }
+  .card .link { margin-top: auto; font-weight: 600; color: #C9480F; text-decoration: none; }
+  .card .link:hover { text-decoration: underline; }
+
+  /* Company details */
+  .details { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  dl { margin: 0; display: grid; grid-template-columns: 220px 1fr; border-top: 1px solid var(--line); }
+  dt, dd { margin: 0; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  dt { color: var(--muted); font-size: 15px; }
+  dd { font-weight: 600; color: var(--navy); overflow-wrap: anywhere; }
+  dd a { color: #C9480F; text-decoration: none; }
+  dd a:hover { text-decoration: underline; }
+  .todo { background: #FFF3B0; padding: 2px 8px; border-radius: 4px; font-weight: 600; }
+
+  /* Footer */
+  footer { padding: 32px 0 44px; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+
+  @media (max-width: 720px) {
+    body { font-size: 16px; }
+    .bar nav { display: none; }
+    .hero { padding: 60px 0 56px; }
+    section { padding: 52px 0; }
+    .two { grid-template-columns: 1fr; }
+    dl { grid-template-columns: 1fr; }
+    dt { padding-bottom: 0; border-bottom: none; }
+    dd { padding-top: 4px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/">
+      <div class="mark">Ec<span>.</span></div>
+      <div>Ecdata Solution &amp; Service</div>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#what-we-do">What we do</a>
+      <a href="#company">Company</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Malaysian data and IT company · since 2019</p>
+      <h1>The company behind EcTuition App.</h1>
+      <p class="lede">Ecdata Solution &amp; Service Sdn. Bhd. has provided data experts since 2019, working through IT services partners on data projects in banking, insurance and other industries. We also build and support EcTuition App for tuition centres, studios and academies.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://app.ectuitionapp.com/landing">See EcTuition App</a>
+        <a class="btn btn-ghost" href="https://wa.me/60168317567">WhatsApp us</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="what-we-do">
+    <div class="wrap">
+      <h2>What we do</h2>
+      <p class="section-intro">Our mission is to make data easy to understand for everyone. Today that takes two forms.</p>
+      <div class="two">
+        <div class="card">
+          <div class="tag">Service</div>
+          <h3>IT outsourcing</h3>
+          <p>We work as a subcontractor to IT services partners, providing data experts for their projects in finance, insurance and other industries.</p>
+          <ul>
+            <li>Data management: data warehouses, integration and migration</li>
+            <li>Report automation and dashboards, including regulatory reporting</li>
+            <li>Technical consultancy on SAS, Teradata, Azure, Power BI and Tableau</li>
+          </ul>
+          <a class="link" href="#contact">Talk to us about your project</a>
+        </div>
+        <div class="card">
+          <div class="tag product">Our product</div>
+          <h3>EcTuition App</h3>
+          <p>Fees billed, sent on WhatsApp and paid. Built in Malaysia for tuition centres, studios and academies.</p>
+          <ul>
+            <li>Students, classes and attendance in one place</li>
+            <li>Monthly bills and payment tracking</li>
+            <li>Works on web and mobile</li>
+          </ul>
+          <a class="link" href="https://app.ectuitionapp.com/landing">Visit the EcTuition App site</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="details" id="company">
+    <div class="wrap">
+      <h2>Company details</h2>
+      <p class="section-intro">Who you are dealing with when you sign up for EcTuition App.</p>
+      <dl>
+        <dt>Registered name</dt>
+        <dd>Ecdata Solution &amp; Service Sdn. Bhd.</dd>
+        <dt>SSM registration no.</dt>
+        <dd>201901000480 (1309806-X)</dd>
+        <dt>Incorporated</dt>
+        <dd>7 January 2019, Kuala Lumpur, under the Companies Act 2016</dd>
+        <dt>MDEC</dt>
+        <dd>Malaysia Digital (MD) Status company. Certificate issued by MDEC on 15 March 2024.</dd>
+        <dt>Product</dt>
+        <dd><a href="https://app.ectuitionapp.com/landing">EcTuition App</a></dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="section-intro">Questions about EcTuition App or our services? We reply on working days.</p>
+      <dl>
+        <dt>Email</dt>
+        <dd><a href="mailto:ectuitionapps@ecdata.com.my">ectuitionapps@ecdata.com.my</a></dd>
+        <dt>WhatsApp</dt>
+        <dd><a href="https://wa.me/60168317567">+60 16-831 7567</a></dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>&copy; 2026 Ecdata Solution &amp; Service Sdn. Bhd. All rights reserved.</div>
+    <div>Made in Malaysia</div>
+  </div>
+</footer>
+
+</body>
+</html>
